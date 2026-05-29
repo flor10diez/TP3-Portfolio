@@ -1,0 +1,443 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: "Onimod";
+    src: url("fuentes/ONIMOD.otf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "1955-Medium";
+    src: url("fuentes/1955 Medium.otf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "1955-Medium", sans-serif;
+    background-color: #D9D9D9;
+    overflow-x: hidden;
+}
+
+/* PANTALLA DE BIENVENIDA */
+.welcome-screen {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg, #FFFFFF 0%, #999999 96.63%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-f10 {
+    width: 10rem;
+    height: 10rem;
+    background-color: #484848;
+    border: 9px solid #797979;
+    border-radius: 22px;
+    color: #FFFFFF;
+    font-family: "Onimod", sans-serif;
+    font-size: 1.5rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+
+.boton-f10:hover {
+    background-color: #8AD81D;
+    border-color: #8AD81D;
+    font-size: 0;
+}
+
+.boton-f10:hover::after {
+    content: "Hi!";
+    font-size: 1.5rem;
+    color: #FFFFFF;
+    font-family: "Onimod", sans-serif;
+}
+
+/* HEADER con degradado lineal y flex */
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #FFFFFF 0%, #999999 96.63%);
+    padding: 2rem;
+    gap: 2rem;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+}
+
+/* NAV VERTICAL - uso sticky para que acompañe el scroll */
+.nav-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    position: sticky;
+    top: 2rem;
+    align-self: flex-start;
+    z-index: 10;
+}
+
+.nav-icono {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #484848;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 0.7rem;
+    font-family: "1955-Medium", sans-serif;
+}
+
+.nav-icono:hover {
+    background-color: #8AD81D;
+}
+
+/* CONTENIDO CENTRAL */
+.header-contenido {
+    flex: 1;
+    min-width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+.titulo-principal {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.im {
+    font-family: "Onimod", sans-serif;
+    font-size: 3rem;
+    color: #000000;
+}
+
+.nombre-flor {
+    font-family: "Onimod", sans-serif;
+    font-size: 5rem;
+    color: #000000;
+}
+
+.nombre-diez {
+    font-family: "Onimod", sans-serif;
+    font-size: 5rem;
+    color: #8AD81D;
+}
+
+/* ABOUT ME */
+.about-bloque {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.about-etiqueta {
+    background-color: #ADB1A8;
+    border: 9px solid #797979;
+    border-radius: 22px;
+    color: #FFFFFF;
+    font-family: "Onimod", sans-serif;
+    font-size: 0.8rem;
+    padding: 1rem;
+    width: 8rem;
+    height: 8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.texto-about {
+    font-family: "1955-Medium", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.5rem;
+    color: #1E1E1E;
+    max-width: 35ch;
+}
+
+/* SECCIONES DERECHA */
+.header-secciones {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    justify-content: center;
+    z-index: 5;
+    margin-left: auto;
+    padding-right: 2rem;
+}
+
+.seccion-recuadro {
+    width: 8rem;
+    height: 8rem;
+    background-color: #ADB1A8;
+    border: 9px solid #797979;
+    border-radius: 22px;
+    color: #FFFFFF;
+    font-family: "Onimod", sans-serif;
+    font-size: 0.8rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.4rem;
+    transition: background-color 0.3s;
+}
+
+/* Hover verde en los recuadros */
+.seccion-recuadro:hover {
+    background-color: #8AD81D;
+    border-color: #8AD81D;
+}
+
+/* BARRA DE HABILIDADES */
+.barra-habilidades {
+    background-color: #8AD81D;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    width: 100%;
+}
+
+.habilidad {
+    font-family: "Onimod", sans-serif;
+    font-size: 0.85rem;
+    color: #000000;
+    line-height: 1.3rem;
+    margin-top: 0;
+}
+
+/* Las habilidades bajadas crean el efecto escalonado */
+.habilidad.bajada {
+    margin-top: 1.5rem;
+}
+
+/* SECCIÓN EXPERIENCIA */
+.experiencia-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.experiencia-foto {
+    flex: 0 0 50%;
+    max-width: 50%;
+}
+
+.experiencia-foto img {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.experiencia-texto {
+    flex: 0 0 50%;
+    max-width: 50%;
+    background-color: #1E1E1E;
+    padding: 3rem 2rem;
+}
+
+.exp-titulo {
+    font-family: "Onimod", sans-serif;
+    font-size: 1.5rem;
+    color: #8AD81D;
+    margin-bottom: 0.3rem;
+    margin-top: 1.5rem;
+}
+
+.exp-titulo:first-child {
+    margin-top: 0;
+}
+
+.exp-subtitulo {
+    font-family: "1955-Medium", sans-serif;
+    font-size: 0.8rem;
+    color: #797979;
+    margin-bottom: 1rem;
+    letter-spacing: 0.1rem;
+}
+
+.exp-parrafo {
+    font-family: "1955-Medium", sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.5rem;
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+    max-width: 45ch;
+}
+
+/* FOOTER */
+footer {
+    width: 100%;
+}
+
+.footer-flex {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.footer-izquierda {
+    flex: 0 0 50%;
+    max-width: 50%;
+    background-color: #D9D9D9;
+    padding: 3rem 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.footer-copyright {
+    font-family: "1955-Medium", sans-serif;
+    font-size: 0.8rem;
+    color: #484848;
+}
+
+.footer-derecha {
+    flex: 0 0 50%;
+    max-width: 50%;
+    background-color: #8AD81D;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.footer-followus {
+    font-family: "Onimod", sans-serif;
+    font-size: 1rem;
+    color: #000000;
+}
+
+.footer-iconos {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.footer-iconos img {
+    width: 2rem;
+    height: auto;
+}
+
+/* DESIGN GRAPHIC PAGE */
+.dg-header {
+    align-items: flex-start;
+}
+
+.dg-header .header-contenido {
+    align-items: flex-start;
+}
+
+.dg-header .titulo-principal {
+    margin-bottom: 2rem;
+}
+
+.dg-contenido {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.dg-recuadro {
+    background-color: #FFFFFF;
+    border: 9px solid #797979;
+    border-radius: 22px;
+    padding: 2rem;
+    width: 280px;
+}
+
+.dg-recuadro .exp-parrafo {
+    color: #000000;
+    font-size: 0.8rem;
+}
+
+/* MEDIA QUERY para celular */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .nav-vertical {
+        flex-direction: row;
+        position: static;
+    }
+
+    .nombre-flor {
+        font-size: 3rem;
+    }
+
+    .nombre-diez {
+        font-size: 3rem;
+    }
+
+    .header-secciones {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-left: 0;
+        padding-right: 0;
+    }
+
+    .seccion-recuadro {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    .about-etiqueta {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    .experiencia-flex {
+        flex-direction: column;
+    }
+
+    .experiencia-foto {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .experiencia-texto {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .footer-izquierda {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+
+    .footer-derecha {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
