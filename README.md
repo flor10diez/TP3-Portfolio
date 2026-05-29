@@ -25,14 +25,8 @@ Tecnologías utilizadas
 Tamaño de pantalla
 1366 x 768 px
 
-Editor de código
-Visual Studio Code
-
 Diseño
 Boceto previo realizado en Figma
-
-Tamaño de pantalla
-1366 x 768 px
 
 Editor de código
 Visual Studio Code# TP3-Portfolio
